@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Laptop",
+        "quantity": 10,
+        "price": 1200.0
+    },
+    {
+        "name": "Mouse",
+        "quantity": 50,
+        "price": 25.5
+    },
+    {
+        "name": "Teclado",
+        "quantity": 30,
+        "price": 75.0
+    },
+    {
+        "name": "Monitor",
+        "quantity": 15,
+        "price": 300.0
+    },
+    {
+        "name": "Carcasas",
+        "quantity": 5,
+        "price": 500.0
+    }
+]
